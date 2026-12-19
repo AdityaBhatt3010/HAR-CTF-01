@@ -168,12 +168,6 @@ A HAR file is more than a record of URLs and status codes. When response content
 
 It is particularly useful when investigating suspicious browser activity, information disclosure and unexpected API communication.
 
-## Flag
-
-```text
-Adi{H@r_Fil3_An@lysls}
-```
-
 ## Disclaimer
 
 This experiment was conducted using an intentionally vulnerable, locally hosted Flask application for educational and research purposes.
